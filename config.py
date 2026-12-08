@@ -11,7 +11,7 @@ class ProjectConfig:
     # Parámetros de simulación
     START_DATE = "2024-01-01"
     END_DATE = "2024-12-31"
-    DATA_FREQUENCY = "15T"  # 15 minutos
+    DATA_FREQUENCY = "15min"  # 15 minutos ("15T" ya no es válido en pandas recientes)
     
     # Rutas de archivos
     DATA_PATH = "data/"
